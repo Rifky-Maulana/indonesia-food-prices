@@ -24,8 +24,8 @@ A spike is a month in which a market's price is at least 30% above its own media
 
 \* Average precision divided by the base rate. The 90% interval comes from resampling test months.
 
-- The model does not see the first wave of a spike coming. It did not warn in May 2022 or August 2025 (shallot), or in March 2022 (red chili).
-- Once a spike has started somewhere, the model warns the markets that are next in line. At the end of June 2022 it warned 66 shallot markets, and 61 of them spiked in July (80% of that month's new spikes).
+- The model does not see the first wave of a spike coming. It gave no warning before the first waves of May 2022 and August 2025 (shallot) or March 2022 (red chili).
+- Once a spike has started somewhere, the model warns the markets that are next in line. At the end of May 2022, after a first wave had hit 112 markets, it warned 66 more shallot markets, and 61 of them spiked in June (80% of that month's new spikes).
 - In quiet months it gave 1–6 warnings per 100 market-months.
 - A calendar rule ("spikes happen in the same month every year") did worse than chance for chili.
 
