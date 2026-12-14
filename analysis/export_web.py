@@ -97,7 +97,7 @@ def main():
             rows_p.append([None if pd.isna(v) else int(round(v / 100) * 100) for v in t.loc[m]])
             rows_l.append([None if pd.isna(v) else int(round(v)) for v in lvl.loc[m]])
             if m in risk.index:
-                rows_r.append([None if pd.isna(v) else int(round(v * 100)) for v in risk.loc[m]])
+                rows_r.append([None if pd.isna(v) else int(np.floor(v * 100)) for v in risk.loc[m]])  # floor: >= 25 here means >= 0.25
             else:
                 rows_r.append(None)
         items[item] = {"label": LABEL[item], "months": months, "price": rows_p, "level": rows_l, "risk": rows_r}
