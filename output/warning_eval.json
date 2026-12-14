@@ -1,0 +1,449 @@
+{
+ "rule": 0.25,
+ "by_item": {
+  "chili_birdseye": {
+   "rule": {
+    "warnings": 257,
+    "right": 98,
+    "precision": 0.381,
+    "caught": 0.184,
+    "new_spikes": 532,
+    "warnings_per_100": 6.2
+   },
+   "tradeoff": {
+    "0.1": {
+     "warnings": 1123,
+     "right": 300,
+     "precision": 0.267,
+     "caught": 0.564,
+     "new_spikes": 532,
+     "warnings_per_100": 27.0
+    },
+    "0.15": {
+     "warnings": 598,
+     "right": 201,
+     "precision": 0.336,
+     "caught": 0.378,
+     "new_spikes": 532,
+     "warnings_per_100": 14.4
+    },
+    "0.2": {
+     "warnings": 376,
+     "right": 152,
+     "precision": 0.404,
+     "caught": 0.286,
+     "new_spikes": 532,
+     "warnings_per_100": 9.0
+    },
+    "0.25": {
+     "warnings": 257,
+     "right": 98,
+     "precision": 0.381,
+     "caught": 0.184,
+     "new_spikes": 532,
+     "warnings_per_100": 6.2
+    },
+    "0.3": {
+     "warnings": 188,
+     "right": 69,
+     "precision": 0.367,
+     "caught": 0.13,
+     "new_spikes": 532,
+     "warnings_per_100": 4.5
+    },
+    "0.4": {
+     "warnings": 95,
+     "right": 29,
+     "precision": 0.305,
+     "caught": 0.055,
+     "new_spikes": 532,
+     "warnings_per_100": 2.3
+    },
+    "0.5": {
+     "warnings": 63,
+     "right": 20,
+     "precision": 0.317,
+     "caught": 0.038,
+     "new_spikes": 532,
+     "warnings_per_100": 1.5
+    }
+   },
+   "base_rate": 0.128,
+   "replays": {
+    "2022-06": {
+     "warnings": 2,
+     "right": 2,
+     "precision": 1.0,
+     "caught": 0.013,
+     "new_spikes": 159,
+     "warnings_per_100": 1.0,
+     "markets": 198
+    },
+    "2023-01": {
+     "warnings": 0,
+     "right": 0,
+     "precision": null,
+     "caught": 0.0,
+     "new_spikes": 32,
+     "warnings_per_100": 0.0,
+     "markets": 211
+    },
+    "2023-10": {
+     "warnings": 0,
+     "right": 0,
+     "precision": null,
+     "caught": 0.0,
+     "new_spikes": 60,
+     "warnings_per_100": 0.0,
+     "markets": 205
+    },
+    "2023-11": {
+     "warnings": 47,
+     "right": 47,
+     "precision": 1.0,
+     "caught": 0.392,
+     "new_spikes": 120,
+     "warnings_per_100": 31.1,
+     "markets": 151
+    }
+   },
+   "quiet_months": {
+    "months": 12,
+    "warnings_per_100": 2.0
+   }
+  },
+  "chili_red": {
+   "rule": {
+    "warnings": 346,
+    "right": 120,
+    "precision": 0.347,
+    "caught": 0.219,
+    "new_spikes": 549,
+    "warnings_per_100": 8.9
+   },
+   "tradeoff": {
+    "0.1": {
+     "warnings": 1413,
+     "right": 383,
+     "precision": 0.271,
+     "caught": 0.698,
+     "new_spikes": 549,
+     "warnings_per_100": 36.5
+    },
+    "0.15": {
+     "warnings": 954,
+     "right": 315,
+     "precision": 0.33,
+     "caught": 0.574,
+     "new_spikes": 549,
+     "warnings_per_100": 24.6
+    },
+    "0.2": {
+     "warnings": 581,
+     "right": 211,
+     "precision": 0.363,
+     "caught": 0.384,
+     "new_spikes": 549,
+     "warnings_per_100": 15.0
+    },
+    "0.25": {
+     "warnings": 346,
+     "right": 120,
+     "precision": 0.347,
+     "caught": 0.219,
+     "new_spikes": 549,
+     "warnings_per_100": 8.9
+    },
+    "0.3": {
+     "warnings": 223,
+     "right": 79,
+     "precision": 0.354,
+     "caught": 0.144,
+     "new_spikes": 549,
+     "warnings_per_100": 5.8
+    },
+    "0.4": {
+     "warnings": 105,
+     "right": 36,
+     "precision": 0.343,
+     "caught": 0.066,
+     "new_spikes": 549,
+     "warnings_per_100": 2.7
+    },
+    "0.5": {
+     "warnings": 62,
+     "right": 27,
+     "precision": 0.435,
+     "caught": 0.049,
+     "new_spikes": 549,
+     "warnings_per_100": 1.6
+    }
+   },
+   "base_rate": 0.142,
+   "replays": {
+    "2022-03": {
+     "warnings": 0,
+     "right": 0,
+     "precision": null,
+     "caught": 0.0,
+     "new_spikes": 143,
+     "warnings_per_100": 0.0,
+     "markets": 197
+    },
+    "2022-05": {
+     "warnings": 1,
+     "right": 0,
+     "precision": 0.0,
+     "caught": 0.0,
+     "new_spikes": 49,
+     "warnings_per_100": 0.7,
+     "markets": 134
+    },
+    "2022-06": {
+     "warnings": 25,
+     "right": 24,
+     "precision": 0.96,
+     "caught": 0.253,
+     "new_spikes": 95,
+     "warnings_per_100": 19.1,
+     "markets": 131
+    },
+    "2023-11": {
+     "warnings": 50,
+     "right": 50,
+     "precision": 1.0,
+     "caught": 0.314,
+     "new_spikes": 159,
+     "warnings_per_100": 25.6,
+     "markets": 195
+    }
+   },
+   "quiet_months": {
+    "months": 14,
+    "warnings_per_100": 5.6
+   }
+  },
+  "garlic": {
+   "rule": {
+    "warnings": 433,
+    "right": 133,
+    "precision": 0.307,
+    "caught": 0.547,
+    "new_spikes": 243,
+    "warnings_per_100": 4.5
+   },
+   "tradeoff": {
+    "0.1": {
+     "warnings": 1151,
+     "right": 188,
+     "precision": 0.163,
+     "caught": 0.774,
+     "new_spikes": 243,
+     "warnings_per_100": 12.1
+    },
+    "0.15": {
+     "warnings": 740,
+     "right": 162,
+     "precision": 0.219,
+     "caught": 0.667,
+     "new_spikes": 243,
+     "warnings_per_100": 7.8
+    },
+    "0.2": {
+     "warnings": 560,
+     "right": 145,
+     "precision": 0.259,
+     "caught": 0.597,
+     "new_spikes": 243,
+     "warnings_per_100": 5.9
+    },
+    "0.25": {
+     "warnings": 433,
+     "right": 133,
+     "precision": 0.307,
+     "caught": 0.547,
+     "new_spikes": 243,
+     "warnings_per_100": 4.5
+    },
+    "0.3": {
+     "warnings": 324,
+     "right": 120,
+     "precision": 0.37,
+     "caught": 0.494,
+     "new_spikes": 243,
+     "warnings_per_100": 3.4
+    },
+    "0.4": {
+     "warnings": 151,
+     "right": 77,
+     "precision": 0.51,
+     "caught": 0.317,
+     "new_spikes": 243,
+     "warnings_per_100": 1.6
+    },
+    "0.5": {
+     "warnings": 89,
+     "right": 44,
+     "precision": 0.494,
+     "caught": 0.181,
+     "new_spikes": 243,
+     "warnings_per_100": 0.9
+    }
+   },
+   "base_rate": 0.025,
+   "replays": {
+    "2023-03": {
+     "warnings": 0,
+     "right": 0,
+     "precision": null,
+     "caught": 0.0,
+     "new_spikes": 39,
+     "warnings_per_100": 0.0,
+     "markets": 205
+    },
+    "2023-05": {
+     "warnings": 76,
+     "right": 53,
+     "precision": 0.697,
+     "caught": 0.726,
+     "new_spikes": 73,
+     "warnings_per_100": 45.8,
+     "markets": 166
+    },
+    "2023-06": {
+     "warnings": 84,
+     "right": 26,
+     "precision": 0.31,
+     "caught": 1.0,
+     "new_spikes": 26,
+     "warnings_per_100": 88.4,
+     "markets": 95
+    },
+    "2023-07": {
+     "warnings": 68,
+     "right": 44,
+     "precision": 0.647,
+     "caught": 0.978,
+     "new_spikes": 45,
+     "warnings_per_100": 89.5,
+     "markets": 76
+    }
+   },
+   "quiet_months": {
+    "months": 51,
+    "warnings_per_100": 1.6
+   }
+  },
+  "shallot": {
+   "rule": {
+    "warnings": 446,
+    "right": 155,
+    "precision": 0.348,
+    "caught": 0.218,
+    "new_spikes": 710,
+    "warnings_per_100": 4.9
+   },
+   "tradeoff": {
+    "0.1": {
+     "warnings": 1716,
+     "right": 358,
+     "precision": 0.209,
+     "caught": 0.504,
+     "new_spikes": 710,
+     "warnings_per_100": 19.0
+    },
+    "0.15": {
+     "warnings": 1011,
+     "right": 246,
+     "precision": 0.243,
+     "caught": 0.346,
+     "new_spikes": 710,
+     "warnings_per_100": 11.2
+    },
+    "0.2": {
+     "warnings": 639,
+     "right": 191,
+     "precision": 0.299,
+     "caught": 0.269,
+     "new_spikes": 710,
+     "warnings_per_100": 7.1
+    },
+    "0.25": {
+     "warnings": 446,
+     "right": 155,
+     "precision": 0.348,
+     "caught": 0.218,
+     "new_spikes": 710,
+     "warnings_per_100": 4.9
+    },
+    "0.3": {
+     "warnings": 329,
+     "right": 131,
+     "precision": 0.398,
+     "caught": 0.185,
+     "new_spikes": 710,
+     "warnings_per_100": 3.6
+    },
+    "0.4": {
+     "warnings": 168,
+     "right": 66,
+     "precision": 0.393,
+     "caught": 0.093,
+     "new_spikes": 710,
+     "warnings_per_100": 1.9
+    },
+    "0.5": {
+     "warnings": 86,
+     "right": 19,
+     "precision": 0.221,
+     "caught": 0.027,
+     "new_spikes": 710,
+     "warnings_per_100": 1.0
+    }
+   },
+   "base_rate": 0.079,
+   "replays": {
+    "2022-05": {
+     "warnings": 0,
+     "right": 0,
+     "precision": null,
+     "caught": 0.0,
+     "new_spikes": 112,
+     "warnings_per_100": 0.0,
+     "markets": 199
+    },
+    "2022-06": {
+     "warnings": 66,
+     "right": 61,
+     "precision": 0.924,
+     "caught": 0.803,
+     "new_spikes": 76,
+     "warnings_per_100": 70.2,
+     "markets": 94
+    },
+    "2025-04": {
+     "warnings": 53,
+     "right": 34,
+     "precision": 0.642,
+     "caught": 0.493,
+     "new_spikes": 69,
+     "warnings_per_100": 27.3,
+     "markets": 194
+    },
+    "2025-08": {
+     "warnings": 0,
+     "right": 0,
+     "precision": null,
+     "caught": 0.0,
+     "new_spikes": 138,
+     "warnings_per_100": 0.0,
+     "markets": 172
+    }
+   },
+   "quiet_months": {
+    "months": 37,
+    "warnings_per_100": 1.4
+   }
+  }
+ }
+}

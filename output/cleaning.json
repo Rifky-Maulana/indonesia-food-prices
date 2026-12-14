@@ -1,0 +1,102 @@
+{
+  "raw_rows": 347002,
+  "dropped_not_retail_kg": 0,
+  "duplicate_rows": 0,
+  "typo_rows_dropped": 2,
+  "typo_examples": [
+    {
+      "market": "Pasar Gamalama",
+      "item": "chili_birdseye",
+      "ym": "2024-03",
+      "price": "40000.0",
+      "neighbours": "123450.0"
+    },
+    {
+      "market": "Pasar Wamanggu",
+      "item": "garlic",
+      "ym": "2025-02",
+      "price": "247500.0",
+      "neighbours": "50000.0"
+    }
+  ],
+  "items": {
+    "beef": {
+      "markets": "208",
+      "months": "83",
+      "first": "2020-01",
+      "last": "2026-11",
+      "rows": "15274"
+    },
+    "chicken": {
+      "markets": "219",
+      "months": "83",
+      "first": "2020-01",
+      "last": "2026-11",
+      "rows": "16394"
+    },
+    "chili_birdseye": {
+      "markets": "213",
+      "months": "49",
+      "first": "2020-01",
+      "last": "2024-01",
+      "rows": "10219"
+    },
+    "chili_red": {
+      "markets": "213",
+      "months": "49",
+      "first": "2020-01",
+      "last": "2024-01",
+      "rows": "10219"
+    },
+    "cooking_oil": {
+      "markets": "221",
+      "months": "83",
+      "first": "2020-01",
+      "last": "2026-11",
+      "rows": "16643"
+    },
+    "eggs": {
+      "markets": "221",
+      "months": "83",
+      "first": "2020-01",
+      "last": "2026-11",
+      "rows": "16673"
+    },
+    "garlic": {
+      "markets": "221",
+      "months": "83",
+      "first": "2020-01",
+      "last": "2026-11",
+      "rows": "16680"
+    },
+    "rice": {
+      "markets": "219",
+      "months": "83",
+      "first": "2020-01",
+      "last": "2026-11",
+      "rows": "16465"
+    },
+    "shallot": {
+      "markets": "221",
+      "months": "83",
+      "first": "2020-01",
+      "last": "2026-11",
+      "rows": "16681"
+    },
+    "sugar": {
+      "markets": "221",
+      "months": "83",
+      "first": "2020-01",
+      "last": "2026-11",
+      "rows": "16668"
+    }
+  },
+  "rows_kept": 151916,
+  "markets": 221,
+  "provinces": 34,
+  "markets_by_region": {
+    "other": 121,
+    "java": 72,
+    "east": 28
+  }
+}
